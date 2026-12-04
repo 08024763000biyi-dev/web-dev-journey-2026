@@ -165,7 +165,7 @@ function dailyWorkHours(daily) {
   }
 
   console.log(totalHours);
-  console.log(mostHoursWorked)
+  console.log(mostHoursWorked);
   const AverageDailyHours = totalHours / daily.length;
   console.log(AverageDailyHours);
   const numberOfDaysWorked = daily.length;

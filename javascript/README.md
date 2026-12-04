@@ -29,6 +29,11 @@ This folder contains my practice files, coding challenges, and assignments as I 
   - Merging arrays with `.concat()`
   - _Includes 2 extra coding challenges._
 
+- `04-DOM/` — Introduction to the Document Object Model:
+  - Selecting elements with `document.querySelector()`
+  - Reading and changing text with `.textContent`
+  - Reading and changing input values with `.value`
+
 ## Built With
 
 - JavaScript (Vanilla)
