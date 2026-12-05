@@ -34,6 +34,12 @@ This folder contains my practice files, coding challenges, and assignments as I 
   - Reading and changing text with `.textContent`
   - Reading and changing input values with `.value`
 
+- `05-Guess-My-Number/` — My first interactive DOM project:
+  - The classic "Guess My Number" game.
+  - Implemented game logic, random number generation (`Math.random`), and state management (score, highscore).
+  - Used `addEventListener` for user clicks.
+  - Manipulated DOM elements (changing text, styles, and input attributes).
+
 ## Built With
 
 - JavaScript (Vanilla)
