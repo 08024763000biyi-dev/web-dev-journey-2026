@@ -40,6 +40,11 @@ This folder contains my practice files, coding challenges, and assignments as I 
   - Used `addEventListener` for user clicks.
   - Manipulated DOM elements (changing text, styles, and input attributes).
 
+- `06-Modal-Window/` — Modal window component:
+  - Selecting multiple elements with `document.querySelectorAll()`.
+  - Adding and removing classes dynamically with `classList.add()` and `.remove()`.
+  - Handling keyboard events (`keydown`) and checking for specific keys (`e.key === 'Escape'`).
+
 ## Built With
 
 - JavaScript (Vanilla)
