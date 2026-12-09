@@ -45,6 +45,13 @@ This folder contains my practice files, coding challenges, and assignments as I 
   - Adding and removing classes dynamically with `classList.add()` and `.remove()`.
   - Handling keyboard events (`keydown`) and checking for specific keys (`e.key === 'Escape'`).
 
+- `07-Pig-Game/` — The Pig Game project:
+  - Deep dive into DOM manipulation and event handling.
+  - Managing game state (scores, active player, playing status).
+  - Rolling dice with `Math.random()` and dynamically updating images.
+  - Switching active players using `classList`.
+  - Implementing the "Hold" and "Reset" game logic.
+
 ## Built With
 
 - JavaScript (Vanilla)
