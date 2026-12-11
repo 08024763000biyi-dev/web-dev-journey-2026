@@ -52,6 +52,14 @@ This folder contains my practice files, coding challenges, and assignments as I 
   - Switching active players using `classList`.
   - Implementing the "Hold" and "Reset" game logic.
 
+- `08-Behind-The-Scenes/` — How JavaScript works under the hood:
+  - JS Engine and Runtime.
+  - Execution Contexts and the Call Stack.
+  - Scope and the Scope Chain.
+  - Variable Environment: Hoisting and the Temporal Dead Zone (TDZ).
+  - The `this` keyword (Regular vs. Arrow functions).
+  - Memory Management: Primitives vs. Objects (Shallow vs. Deep copies) and Garbage Collection.
+
 ## Built With
 
 - JavaScript (Vanilla)
