@@ -21,7 +21,7 @@ This folder contains my practice files, coding challenges, and assignments as I 
   - Iteration: `for` loops, `while` loops, `break`, and `continue`
   - _Includes 4 coding challenges and the section quiz._
 
-- `03-Developer-Skills/` — Problem-solving and debugging:
+- `developer-skills/` — Problem-solving and debugging:
   - The problem-solving framework (understanding the problem, breaking it into sub-problems)
   - Debugging tools: breakpoints, `console.warn`, `console.error`, and `console.table`
   - Identifying and fixing bugs
@@ -29,36 +29,49 @@ This folder contains my practice files, coding challenges, and assignments as I 
   - Merging arrays with `.concat()`
   - _Includes 2 extra coding challenges._
 
-- `04-DOM/` — Introduction to the Document Object Model:
+- `project-1-guess-my-number/` - DOM
+  — Introduction to the Document Object Model:
   - Selecting elements with `document.querySelector()`
   - Reading and changing text with `.textContent`
   - Reading and changing input values with `.value`
-
-- `05-Guess-My-Number/` — My first interactive DOM project:
+    — My first interactive DOM project:
   - The classic "Guess My Number" game.
   - Implemented game logic, random number generation (`Math.random`), and state management (score, highscore).
   - Used `addEventListener` for user clicks.
   - Manipulated DOM elements (changing text, styles, and input attributes).
 
-- `06-Modal-Window/` — Modal window component:
+- `project-2-modal-window/` — Modal window component:
   - Selecting multiple elements with `document.querySelectorAll()`.
   - Adding and removing classes dynamically with `classList.add()` and `.remove()`.
   - Handling keyboard events (`keydown`) and checking for specific keys (`e.key === 'Escape'`).
 
-- `07-Pig-Game/` — The Pig Game project:
+- `project-3-pig-game/` — The Pig Game project:
   - Deep dive into DOM manipulation and event handling.
   - Managing game state (scores, active player, playing status).
   - Rolling dice with `Math.random()` and dynamically updating images.
   - Switching active players using `classList`.
   - Implementing the "Hold" and "Reset" game logic.
 
-- `08-Behind-The-Scenes/` — How JavaScript works under the hood:
+- `js-behind-the-scenes/` — How JavaScript works under the hood:
   - JS Engine and Runtime.
   - Execution Contexts and the Call Stack.
   - Scope and the Scope Chain.
   - Variable Environment: Hoisting and the Temporal Dead Zone (TDZ).
   - The `this` keyword (Regular vs. Arrow functions).
   - Memory Management: Primitives vs. Objects (Shallow vs. Deep copies) and Garbage Collection.
+
+- `data-Structures-operators/` — Modern operators, data structures, and strings:
+  - Destructuring arrays and objects (defaults, renaming, nested destructuring)
+  - The Spread operator (`...`) and Rest pattern/parameters
+  - Short-circuiting with `&&` and `||`
+  - Nullish coalescing (`??`) and logical assignment operators (`??=`, `||=`, `&&=`)
+  - Optional chaining (`?.`)
+  - Looping arrays with `for...of`
+  - Enhanced object literals (shorthand properties, computed keys, shorthand methods)
+  - Looping objects with `Object.keys()`, `Object.values()`, and `Object.entries()`
+  - Sets and Maps (fundamentals, iteration, and when to use each data structure)
+  - Working with strings (`.slice()`, `.trim()`, `.replace()`, `.split()`, `.join()`, `.padStart()`, `.padEnd()`, `.repeat()`, etc.)
+  - _Includes 4 coding challenges and string methods practice._
 
 ## Built With
 
