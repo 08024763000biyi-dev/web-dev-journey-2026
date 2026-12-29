@@ -86,7 +86,6 @@ Here are the projects I have built during my journey:
 
 ![Furniture Page Project](furniture-page/images/furniture-page-preview.png)
 
-
 ## 🛠 Tech Stack
 
 - HTML5
@@ -99,6 +98,8 @@ Here are the projects I have built during my journey:
 Here are my deployed projects:
 
 - **[Omnifood](https://omnifood-build-israel.netlify.app)** - Fully responsive food delivery landing page
+
+- **[CleanSpace Lagos](https://cleanspacelagos.netlify.app/)** - Responsive cleaning service landing page with live pricing calculator and WhatsApp booking
 
 ## 📁 How to View These Projects
 
