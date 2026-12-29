@@ -14,13 +14,13 @@ Welcome to my coding log! This repository serves as a documentation of my journe
 
 Here are the projects I have built during my journey:
 
-- **[CleanSpace Lagos](cleanspace-lagos/)**: ✅ Completed - A responsive landing page for a Lagos cleaning service, built with Tailwind CSS v4 and vanilla JavaScript. Features a sticky header, mobile navigation, an instant estimate calculator with live pricing, dynamic WhatsApp booking messages, a filterable portfolio gallery and an FAQ accordion.
 - **[Omnifood](omnifood/)**: ✅ Completed - A fully responsive, AI-powered food delivery landing page built as the capstone project of my HTML & CSS course. Features a sticky navigation with smooth scrolling, hero section, social proof logos, a 3-step process, interactive meal showcases, testimonials, pricing tables, and a lead-capture form. Built using semantic HTML, modern CSS (Flexbox & Grid), mobile-first media queries, and basic JavaScript for interactivity. Optimized for production and deployed live to Netlify.
 - **[Code Magazine](code-magazine/)**: ✅ Completed - A semantic HTML structure project now fully styled with CSS (fonts, colors, typography, link states, body border, CSS Box Model, display property, positioning, pseudo-elements, float styling, box-sizing, flexbox, and CSS Grid).
 - **[Product Page](product-page/)**: ✅ Completed - A product page for Converse Chuck Taylor sneakers with HTML structure and CSS styling (button hover effects, list styling, borders, link states, `cursor: pointer`, CSS Box Model, display property, positioning, pseudo-elements, float styling, a full flexbox rebuild, and a full CSS Grid rebuild).
 - **[Furniture Page](furniture-page/)**: ✅ Completed - A design-focused landing page for a furniture brand, built to practice UI design (typography, color palettes, icons, white space, border radius, box shadows, and layout).
 - **[UI Components](components/)**: ✅ Completed - A collection of reusable UI components (accordion, carousel, table, pagination, hero section, web app layout).
 - **[Tailwind Practice](tailwind-practice/)**: 🚧 In Progress - A dedicated practice folder for mastering Tailwind CSS v4 utility classes, layout techniques, and building various UI elements.
+- **[CleanSpace Lagos](cleanspace-lagos/)**: ✅ Completed - A responsive landing page for a Lagos cleaning service, built with Tailwind CSS v4 and vanilla JavaScript. Features a sticky header, mobile navigation, an instant estimate calculator with live pricing, dynamic WhatsApp booking messages, a filterable portfolio gallery and an FAQ accordion.
 
 ## 📅 Progress Log
 
@@ -76,6 +76,8 @@ Here are the projects I have built during my journey:
 
 ## 🖼️ Project Previews
 
+![CleanSpace Lagos Project](cleanspace-lagos/images/CleanSpaceLagos-preview.png)
+
 ![Omnifood Project](omnifood/images/omnifood-hero-preview.png)
 
 ![Code Magazine Project](images/code-magazine-preview.png)
@@ -84,7 +86,6 @@ Here are the projects I have built during my journey:
 
 ![Furniture Page Project](furniture-page/images/furniture-page-preview.png)
 
-![CleanSpace Lagos Project](cleanspace-lagos/images/CleanSpaceLagos-preview.png)
 
 ## 🛠 Tech Stack
 
