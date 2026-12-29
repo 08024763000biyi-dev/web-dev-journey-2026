@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+      --navy: #0B1220;
+      --orange: #FF7A00;
+      --orange-dark: #E56A00;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 4rem;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    }
+
+    .header-scrolled {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Estimate / option buttons */
+    .option-btn {
+      border: 1px solid #E2E8F0;
+      background: #fff;
+      cursor: pointer;
+      transition: border-color .15s ease, background-color .15s ease, box-shadow .15s ease;
+    }
+    .option-btn:hover {
+      border-color: rgba(255, 122, 0, 0.55);
+    }
+    .option-btn.is-selected {
+      border-color: var(--orange);
+      background: #FFF7ED;
+      box-shadow: 0 0 0 1px rgba(255, 122, 0, 0.18);
+    }
+
+    /* Gallery filters */
+    .filter-btn {
+      border: 1px solid #E2E8F0;
+      background: #fff;
+      color: #475569;
+      cursor: pointer;
+    }
+    .filter-btn:hover {
+      border-color: #CBD5E1;
+    }
+    .filter-btn.is-active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+    .work-item.is-hidden {
+      display: none;
+    }
+
+    /* FAQ accordion */
+    .faq-answer {
+      display: none;
+    }
+    .faq-item.is-open .faq-answer {
+      display: block;
+    }
+    .faq-icon {
+      transition: transform .2s ease, color .2s ease;
+    }
+    .faq-item.is-open .faq-icon {
+      transform: rotate(45deg);
+      color: var(--orange);
+    }
+    .faq-toggle{
+      cursor: pointer;
+    }
