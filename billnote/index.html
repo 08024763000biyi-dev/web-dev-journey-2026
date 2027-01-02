@@ -1,0 +1,1971 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>
+      BillNote — Send clean Naira invoices. Get paid on time.
+    </title>
+    <meta
+      name="description"
+      content="Built for Nigerian freelancers and small businesses. Attach your local bank details, handle 7.5% VAT, and send reminders straight to WhatsApp."
+    />
+    <meta name="theme-color" content="#0F172A" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="src/style.css" />
+    <script type="module" src="src/main.js" defer></script>
+  </head>
+
+  <body
+    id="top"
+    class="bg-[#F8FAFC] font-sans text-slate-900 antialiased"
+  >
+    <!-- ============ SCROLL-MORPHING GLASS HEADER ============ -->
+    <header id="site-header" class="z-50">
+      <div
+        class="header-inner flex items-center justify-between gap-3 px-4 sm:px-6 lg:px-8"
+      >
+        <a href="#top" class="flex shrink-0 items-center gap-2.5">
+          <span
+            class="grid size-8 place-items-center rounded-lg bg-blue-600 text-xs font-semibold text-white"
+            >B</span
+          >
+          <span class="text-base font-semibold tracking-tight"
+            >BillNote</span
+          >
+        </a>
+
+        <nav
+          class="hidden items-center gap-1 text-xs font-medium md:flex"
+          aria-label="Main"
+        >
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#builder" class="nav-link">Create Invoice</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            data-auth-open="signup"
+            class="cursor-pointer rounded-full bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-700"
+          >
+            Start free
+          </button>
+
+          <button
+            id="menu-btn"
+            type="button"
+            class="cursor-pointer grid size-8 place-items-center rounded-full border transition md:hidden"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Open menu"
+          >
+            <svg
+              class="size-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile dropdown -->
+      <div
+        id="mobile-menu"
+        class="hidden border-t px-3 pb-3 pt-2 md:hidden"
+      >
+        <nav class="flex flex-col gap-1 text-sm font-medium">
+          <a
+            href="#features"
+            class="rounded-lg px-3 py-2 transition hover:bg-white/10"
+            >Features</a
+          >
+          <a
+            href="#builder"
+            class="rounded-lg px-3 py-2 transition hover:bg-white/10"
+            >Create Invoice</a
+          >
+          <a
+            href="#pricing"
+            class="rounded-lg px-3 py-2 transition hover:bg-white/10"
+            >Pricing</a
+          >
+          <a
+            href="#faq"
+            class="rounded-lg px-3 py-2 transition hover:bg-white/10"
+            >FAQ</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section
+        class="bg-[#F8FAFC] pb-16 pt-28 sm:pt-32 lg:pb-24 lg:pt-36"
+      >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div
+            class="grid items-center gap-12 lg:grid-cols-[1.08fr_0.92fr]"
+          >
+            <div>
+              <h1
+                class="max-w-xl text-4xl font-bold leading-[1.08] tracking-tight text-slate-900 sm:text-5xl lg:text-[3.35rem]"
+              >
+                Send clean Naira invoices. Get paid on time.
+              </h1>
+
+              <p
+                class="mt-5 max-w-lg text-base font-normal leading-relaxed text-slate-600 sm:text-lg"
+              >
+                Built for Nigerian freelancers and small businesses.
+                Attach your local bank details, handle 7.5% VAT, and
+                send reminders straight to WhatsApp.
+              </p>
+
+              <div class="mt-8 flex flex-wrap items-center gap-3">
+                <a
+                  href="#builder"
+                  class="inline-flex items-center justify-center rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700 active:scale-[0.98]"
+                >
+                  Start free
+                </a>
+                <a
+                  href="#builder"
+                  class="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white px-6 py-3 text-sm font-medium text-slate-800 shadow-sm transition hover:border-slate-300 hover:bg-slate-50 active:scale-[0.98]"
+                >
+                  Try live invoice ↓
+                </a>
+              </div>
+
+              <p class="mt-5 text-xs text-slate-500">
+                No card required · Works with GTBank, Access, Zenith,
+                Kuda &amp; Moniepoint
+              </p>
+            </div>
+
+            <!-- Hero invoice card -->
+            <div class="mx-auto w-full max-w-sm">
+              <div
+                class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xl shadow-slate-900/5 sm:p-6"
+              >
+                <div
+                  class="flex items-center justify-between text-xs"
+                >
+                  <span
+                    class="font-medium uppercase tracking-wider text-slate-400"
+                    >INV-0104</span
+                  >
+                  <span
+                    class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-medium text-emerald-700"
+                  >
+                    <span
+                      class="size-1.5 rounded-full bg-emerald-500"
+                    ></span>
+                    Paid
+                  </span>
+                </div>
+
+                <div class="mt-4">
+                  <p class="text-base font-semibold text-slate-900">
+                    Kolawole Studio
+                  </p>
+                  <p class="mt-0.5 text-xs text-slate-500">
+                    → Lagos Brew Co.
+                  </p>
+                </div>
+
+                <div
+                  class="mt-5 space-y-3 border-t border-slate-100 pt-4 text-xs sm:text-sm"
+                >
+                  <div
+                    class="flex items-center justify-between gap-4"
+                  >
+                    <span class="text-slate-600"
+                      >Brand Identity Package</span
+                    >
+                    <span
+                      class="font-medium tabular-nums text-slate-900"
+                      >₦350,000.00</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center justify-between gap-4"
+                  >
+                    <span class="text-slate-600"
+                      >Social Media Kit</span
+                    >
+                    <span
+                      class="font-medium tabular-nums text-slate-900"
+                      >₦100,000.00</span
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4"
+                >
+                  <span class="text-xs text-slate-500"
+                    >Total Paid</span
+                  >
+                  <span
+                    class="text-lg font-semibold tracking-tight tabular-nums text-slate-900 sm:text-xl"
+                    >₦450,000.00</span
+                  >
+                </div>
+
+                <div
+                  class="mt-5 flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2.5 text-[11px] text-slate-600"
+                >
+                  <span>Bank Transfer</span>
+                  <span
+                    class="font-medium tabular-nums text-slate-800"
+                    >GTBank · 0123456789</span
+                  >
+                </div>
+
+                <p
+                  class="mt-4 inline-flex items-center gap-1.5 text-[11px] text-slate-400"
+                >
+                  <svg
+                    class="size-3.5 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  Sent via WhatsApp · 2m ago
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TRUSTED BAR ============ -->
+      <section class="border-y border-slate-200/80 bg-white py-8">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <p class="text-center text-xs text-slate-500">
+            Trusted by 2,400+ freelancers, studios, and growing teams
+            across Lagos, Abuja &amp; PH
+          </p>
+          <div
+            class="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 text-sm font-semibold tracking-tight text-slate-700 sm:text-base"
+          >
+            <span>Kolawole Studio</span>
+            <span>Ade &amp; Co.</span>
+            <span>Mainland Supply</span>
+            <span>Tunde Shoots</span>
+            <span>Eko Freight</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ HOW IT WORKS ============ -->
+      <section
+        class="border-b border-slate-200/80 bg-white py-14 lg:py-20"
+      >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-xl">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-blue-400"
+            >
+              How it works
+            </p>
+            <h2
+              class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+            >
+              From work done to alert received
+            </h2>
+          </div>
+
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <div
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6"
+            >
+              <span
+                class="grid size-8 place-items-center rounded-lg bg-blue-600/10 text-xs font-semibold text-blue-400"
+                >01</span
+              >
+              <h3 class="mt-4 text-base font-semibold text-slate-900">
+                Add items &amp; bank details
+              </h3>
+              <p
+                class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Pick your Nigerian bank, enter line items, and toggle
+                7.5% VAT if your client needs it.
+              </p>
+            </div>
+
+            <div
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6"
+            >
+              <span
+                class="grid size-8 place-items-center rounded-lg bg-blue-600/10 text-xs font-semibold text-blue-400"
+                >02</span
+              >
+              <h3 class="mt-4 text-base font-semibold text-slate-900">
+                Send via WhatsApp
+              </h3>
+              <p
+                class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                One click opens a pre-filled WhatsApp message with
+                your breakdown, total, and account number.
+              </p>
+            </div>
+
+            <div
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6"
+            >
+              <span
+                class="grid size-8 place-items-center rounded-lg bg-blue-600/10 text-xs font-semibold text-blue-400"
+                >03</span
+              >
+              <h3 class="mt-4 text-base font-semibold text-slate-900">
+                Get paid directly
+              </h3>
+              <p
+                class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Clients transfer straight to your local bank account
+                with zero platform cuts or extra fees.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ LIVE INVOICE BUILDER ============ -->
+      <section id="builder" class="bg-[#F8FAFC] py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-blue-400"
+            >
+              Invoice Builder
+            </p>
+            <h2
+              class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+            >
+              Create your invoice
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 sm:text-base">
+              Fill in your details below and send your Naira invoice
+              straight to WhatsApp.
+            </p>
+          </div>
+
+          <div class="mt-8 grid gap-6 lg:grid-cols-[1.06fr_0.94fr]">
+            <!-- Form card -->
+            <div
+              class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
+            >
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="block">
+                  <span class="text-[11px] font-medium text-slate-600"
+                    >Business Name</span
+                  >
+                  <input
+                    id="biz-name"
+                    type="text"
+                    value="Tobi Balogun Design"
+                    autocomplete="organization"
+                    class="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15 sm:text-sm"
+                  />
+                </label>
+
+                <label class="block">
+                  <span class="text-[11px] font-medium text-slate-600"
+                    >Client Name</span
+                  >
+                  <input
+                    id="client-name"
+                    type="text"
+                    value="Lagos Brew Co."
+                    autocomplete="off"
+                    class="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15 sm:text-sm"
+                  />
+                </label>
+
+                <label class="block">
+                  <span class="text-[11px] font-medium text-slate-600"
+                    >Bank Name</span
+                  >
+                  <select
+                    id="bank-name"
+                    class="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15 sm:text-sm"
+                  >
+                    <option value="GTBank">GTBank</option>
+                    <option value="Access Bank">Access Bank</option>
+                    <option value="Zenith Bank">Zenith Bank</option>
+                    <option value="Kuda">Kuda</option>
+                    <option value="Moniepoint">Moniepoint</option>
+                  </select>
+                </label>
+
+                <label class="block">
+                  <span class="text-[11px] font-medium text-slate-600"
+                    >Account Number</span
+                  >
+                  <input
+                    id="account-number"
+                    type="text"
+                    value="0123456789"
+                    maxlength="12"
+                    inputmode="numeric"
+                    class="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs tabular-nums text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15 sm:text-sm"
+                  />
+                </label>
+              </div>
+
+              <!-- Line items -->
+              <div class="mt-6">
+                <div
+                  class="flex items-center justify-between text-[11px] font-medium text-slate-600"
+                >
+                  <span>Line Items</span>
+                  <span>Amount (₦)</span>
+                </div>
+
+                <div
+                  id="line-items-list"
+                  class="mt-2.5 space-y-2.5"
+                ></div>
+
+                <button
+                  id="add-item-btn"
+                  type="button"
+                  class="mt-3 text-xs font-semibold text-blue-400 transition hover:text-blue-700 cursor-pointer"
+                >
+                  + Add Item
+                </button>
+              </div>
+
+              <!-- VAT toggle -->
+              <div
+                class="mt-6 flex items-start justify-between gap-4 border-t border-slate-100 pt-5"
+              >
+                <div>
+                  <p class="text-xs font-semibold text-slate-900">
+                    Add 7.5% VAT
+                  </p>
+                  <p class="mt-0.5 text-[11px] text-slate-500">
+                    Automatically calculates FIRS standard rate
+                  </p>
+                </div>
+
+                <label
+                  class="relative inline-flex cursor-pointer items-center"
+                >
+                  <input
+                    id="vat-toggle"
+                    type="checkbox"
+                    class="peer sr-only"
+                  />
+                  <span
+                    class="flex h-6 w-11 items-center rounded-full bg-slate-200 p-0.5 transition-colors peer-checked:bg-blue-600"
+                  >
+                    <span
+                      class="size-5 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-5"
+                    ></span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Preview card -->
+            <div
+              id="invoice-preview-card"
+              class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
+            >
+              <div>
+                <div
+                  class="flex items-center justify-between text-[10px] font-medium uppercase tracking-wider text-slate-400"
+                >
+                  <span>Invoice Preview</span>
+                  <span>INV-0104</span>
+                </div>
+
+                <div
+                  class="mt-4 flex items-start justify-between gap-4"
+                >
+                  <div>
+                    <p
+                      id="preview-biz-name"
+                      class="text-sm font-semibold text-slate-900 sm:text-base"
+                    >
+                      Tobi Balogun Design
+                    </p>
+                    <p class="mt-0.5 text-[11px] text-slate-400">
+                      Billed to
+                    </p>
+                  </div>
+                  <p
+                    id="preview-client-name"
+                    class="text-right text-sm font-semibold text-slate-900 sm:text-base"
+                  >
+                    Lagos Brew Co.
+                  </p>
+                </div>
+
+                <div
+                  id="preview-items"
+                  class="mt-5 space-y-2.5 border-t border-slate-100 pt-4 text-xs sm:text-sm"
+                ></div>
+
+                <div
+                  class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-xs sm:text-sm"
+                >
+                  <div
+                    class="flex items-center justify-between text-slate-600"
+                  >
+                    <span>Subtotal</span>
+                    <span
+                      id="preview-subtotal"
+                      class="font-medium tabular-nums text-slate-900"
+                      >₦215,000.00</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center justify-between text-slate-600"
+                  >
+                    <span>VAT (7.5%)</span>
+                    <span
+                      id="preview-vat"
+                      class="font-medium tabular-nums text-slate-900"
+                      >₦0.00</span
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="mt-4 flex items-center justify-between rounded-lg bg-[#0F172A] px-4 py-3 text-white"
+                >
+                  <span class="text-xs font-medium sm:text-sm"
+                    >Total Due</span
+                  >
+                  <span
+                    id="preview-total"
+                    class="text-base font-semibold tracking-tight tabular-nums sm:text-lg"
+                    >₦215,000.00</span
+                  >
+                </div>
+
+                <div
+                  class="mt-3 flex items-center justify-between rounded-lg bg-slate-50 px-3.5 py-2.5 text-[11px] text-slate-600"
+                >
+                  <span>Pay via Bank Transfer</span>
+                  <span
+                    id="preview-bank-details"
+                    class="font-medium tabular-nums text-slate-800"
+                    >GTBank · 0123456789</span
+                  >
+                </div>
+              </div>
+
+              <div class="invoice-actions mt-6 space-y-2.5">
+                <a
+                  id="whatsapp-send-btn"
+                  href="https://wa.me/2349059754416?text=Hello"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-4 py-3 text-xs font-semibold text-white shadow-sm transition hover:bg-blue-700 active:scale-[0.99] sm:text-sm"
+                >
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                    />
+                  </svg>
+                  Send via WhatsApp
+                </a>
+
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button
+                    id="copy-details-btn"
+                    type="button"
+                    class="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-xs font-medium text-slate-700 transition hover:border-slate-300 hover:bg-slate-50 active:scale-[0.99]"
+                  >
+                    <svg
+                      class="size-3.5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        x="9"
+                        y="9"
+                        width="13"
+                        height="13"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <path
+                        d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                      ></path>
+                    </svg>
+                    <span>Copy details</span>
+                  </button>
+
+                  <button
+                    id="download-pdf-btn"
+                    type="button"
+                    class="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-xs font-medium text-slate-700 transition hover:border-slate-300 hover:bg-slate-50 active:scale-[0.99]"
+                  >
+                    <svg
+                      class="size-3.5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
+                      ></path>
+                    </svg>
+                    <span>Download PDF</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FEATURES BENTO ============ -->
+      <section id="features" class="bg-white py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-blue-400"
+            >
+              Features
+            </p>
+            <h2
+              class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+            >
+              Everything you need to get paid faster
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 sm:text-base">
+              Designed around how Nigerian freelancers and vendors
+              actually bill clients.
+            </p>
+          </div>
+
+          <div class="mt-10 grid gap-5 lg:grid-cols-12">
+            <article
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7 lg:col-span-6"
+            >
+              <h3 class="text-base font-semibold text-slate-900">
+                Local Bank Details
+              </h3>
+              <p
+                class="mt-2 max-w-md text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Embed your Nigerian bank account directly on every
+                invoice so clients transfer in seconds without asking
+                for account numbers.
+              </p>
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-slate-700"
+                  >GTBank</span
+                >
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-slate-700"
+                  >Access Bank</span
+                >
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-slate-700"
+                  >Zenith Bank</span
+                >
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-slate-700"
+                  >Kuda</span
+                >
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-slate-700"
+                  >Moniepoint</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7 lg:col-span-6"
+            >
+              <h3 class="text-base font-semibold text-slate-900">
+                One-Click WhatsApp Reminders
+              </h3>
+              <p
+                class="mt-2 max-w-md text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Follow up politely with a pre-filled link and total
+                due—no awkward typing.
+              </p>
+              <div
+                class="mt-6 rounded-xl border border-slate-200 bg-white p-3.5 text-xs shadow-sm"
+              >
+                <div
+                  class="flex items-center justify-between text-[11px]"
+                >
+                  <span class="font-medium text-slate-800"
+                    >To Lagos Brew Co.</span
+                  >
+                  <span class="text-slate-400">10:42 AM</span>
+                </div>
+                <p
+                  class="mt-2 text-[11px] leading-relaxed text-slate-600"
+                >
+                  Hi team, sharing INV-0104 (₦450,000.00) due Friday.
+                  Bank details are inside.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7 lg:col-span-7"
+            >
+              <h3 class="text-base font-semibold text-slate-900">
+                Real-Time Status Tracking
+              </h3>
+              <p
+                class="mt-2 max-w-md text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Know the moment a client opens your link and mark
+                transfers paid in one tap.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-2">
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-slate-500"
+                  >Draft</span
+                >
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-blue-600"
+                  >Sent</span
+                >
+                <span
+                  class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-medium text-blue-600"
+                  >Viewed</span
+                >
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-medium text-emerald-700"
+                >
+                  <span
+                    class="size-1.5 rounded-full bg-emerald-500"
+                  ></span>
+                  Paid
+                </span>
+              </div>
+            </article>
+
+            <article
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7 lg:col-span-5"
+            >
+              <h3 class="text-base font-semibold text-slate-900">
+                Automatic 7.5% VAT Math
+              </h3>
+              <p
+                class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Toggle Nigeria's 7.5% VAT per invoice. BillNote
+                computes exact kobo-level totals with zero spreadsheet
+                errors.
+              </p>
+              <div
+                class="mt-6 grid grid-cols-3 gap-2 rounded-xl border border-slate-200 bg-white p-3.5 text-center shadow-sm"
+              >
+                <div>
+                  <p class="text-[10px] text-slate-400">Subtotal</p>
+                  <p
+                    class="mt-1 text-xs font-semibold tabular-nums text-slate-900"
+                  >
+                    ₦200,000.00
+                  </p>
+                </div>
+                <div class="border-x border-slate-100 px-1">
+                  <p class="text-[10px] text-slate-400">VAT (7.5%)</p>
+                  <p
+                    class="mt-1 text-xs font-semibold tabular-nums text-slate-900"
+                  >
+                    ₦15,000.00
+                  </p>
+                </div>
+                <div>
+                  <p class="text-[10px] text-slate-400">Total</p>
+                  <p
+                    class="mt-1 text-xs font-semibold tabular-nums text-blue-600"
+                  >
+                    ₦215,000.00
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7 lg:col-span-5"
+            >
+              <h3 class="text-base font-semibold text-slate-900">
+                Clean Branded Invoice Layouts
+              </h3>
+              <p
+                class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Add your studio logo, business address, and payment
+                terms on crisp paper-grade layouts.
+              </p>
+              <div
+                class="mt-6 flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm"
+              >
+                <div class="flex items-center gap-3">
+                  <span
+                    class="grid size-9 shrink-0 place-items-center rounded-lg bg-[#0F172A] text-[10px] font-semibold text-white"
+                    >KS</span
+                  >
+                  <div>
+                    <p class="text-xs font-semibold text-slate-900">
+                      Kolawole Studio
+                    </p>
+                    <p class="text-[10px] text-slate-400">
+                      RC 1849201 · Victoria Island
+                    </p>
+                  </div>
+                </div>
+                <span class="text-[10px] font-medium text-slate-400"
+                  >INV-0195</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7 lg:col-span-7"
+            >
+              <h3 class="text-base font-semibold text-slate-900">
+                Repeat Client Directory
+              </h3>
+              <p
+                class="mt-2 max-w-md text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Save client contact details and billing history so
+                your next invoice takes seconds.
+              </p>
+              <div class="mt-6 space-y-2">
+                <div
+                  class="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs shadow-sm"
+                >
+                  <span class="font-medium text-slate-800"
+                    >Lagos Brew Co.</span
+                  >
+                  <span class="text-slate-500"
+                    >4 invoices ·
+                    <span
+                      class="font-semibold tabular-nums text-slate-800"
+                      >₦1.2M</span
+                    ></span
+                  >
+                </div>
+                <div
+                  class="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs shadow-sm"
+                >
+                  <span class="font-medium text-slate-800"
+                    >Eko Freight</span
+                  >
+                  <span class="text-slate-500"
+                    >7 invoices ·
+                    <span
+                      class="font-semibold tabular-nums text-slate-800"
+                      >₦2.8M</span
+                    ></span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ DARK STATS ============ -->
+      <section class="bg-[#0F172A] py-12 text-white sm:py-16">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-8 sm:grid-cols-3">
+            <div>
+              <p
+                class="text-3xl font-bold tracking-tight tabular-nums sm:text-4xl"
+              >
+                ₦4.2B+
+              </p>
+              <p class="mt-1.5 text-xs text-slate-400 sm:text-sm">
+                Invoices sent through BillNote
+              </p>
+            </div>
+            <div>
+              <p
+                class="text-3xl font-bold tracking-tight sm:text-4xl"
+              >
+                3× faster
+              </p>
+              <p class="mt-1.5 text-xs text-slate-400 sm:text-sm">
+                Average time to bank transfer
+              </p>
+            </div>
+            <div>
+              <p
+                class="text-3xl font-bold tracking-tight sm:text-4xl"
+              >
+                Under 60s
+              </p>
+              <p class="mt-1.5 text-xs text-slate-400 sm:text-sm">
+                To build your first invoice
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PRICING ============ -->
+      <section id="pricing" class="bg-[#F8FAFC] py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-blue-600"
+            >
+              Pricing
+            </p>
+            <h2
+              class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+            >
+              Simple Naira pricing. Start free.
+            </h2>
+            <p class="mt-2 text-sm text-slate-600">
+              No dollar charges, no FX surprises.
+            </p>
+
+            <div
+              class="mt-5 inline-flex items-center rounded-full border border-slate-200 bg-white p-1 text-xs font-medium shadow-sm"
+            >
+              <button
+                id="billing-monthly"
+                type="button"
+                class="rounded-full bg-[#0F172A] px-4 py-1.5 text-white transition cursor-pointer"
+                aria-pressed="true"
+              >
+                Monthly
+              </button>
+              <button
+                id="billing-yearly"
+                type="button"
+                class="rounded-full px-4 py-1.5 text-slate-600 transition cursor-pointer"
+                aria-pressed="false"
+              >
+                Yearly
+                <span
+                  class="ml-0.5 text-[10px] font-semibold text-blue-600"
+                  >Save 20%</span
+                >
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <div
+              class="flex flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm"
+            >
+              <p class="text-sm font-semibold text-slate-900">
+                Starter
+              </p>
+              <p class="mt-3 flex items-baseline gap-1.5">
+                <span
+                  class="text-3xl font-bold tracking-tight tabular-nums text-slate-900"
+                  >₦0</span
+                >
+                <span class="text-xs text-slate-500">/month</span>
+              </p>
+              <p class="mt-1 text-[11px] text-slate-400">
+                Free forever
+              </p>
+
+              <ul
+                class="mt-6 flex-1 space-y-2.5 text-xs text-slate-600 sm:text-sm"
+              >
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >5 invoices/mo
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >Local bank details
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >WhatsApp share
+                </li>
+              </ul>
+
+              <a
+                href="#builder"
+                class="mt-7 inline-flex w-full items-center justify-center rounded-lg border border-slate-200 px-4 py-2.5 text-xs font-semibold text-slate-800 transition hover:bg-slate-50"
+              >
+                Start free
+              </a>
+            </div>
+
+            <div
+              class="relative flex flex-col rounded-2xl border-2 border-blue-600 bg-white p-7 shadow-lg shadow-blue-600/10"
+            >
+              <div class="flex items-center justify-between">
+                <p class="text-sm font-semibold text-slate-900">
+                  Pro
+                </p>
+                <span
+                  class="rounded-full bg-blue-50 px-2.5 py-0.5 text-[10px] font-medium text-blue-600"
+                  >Most Popular</span
+                >
+              </div>
+
+              <p class="mt-3 flex items-baseline gap-1.5">
+                <span
+                  id="pro-price"
+                  class="text-3xl font-bold tracking-tight tabular-nums text-slate-900"
+                  >₦4,500</span
+                >
+                <span class="text-xs text-slate-500">/month</span>
+              </p>
+              <p id="pro-sub" class="mt-1 text-[11px] text-slate-400">
+                Billed monthly · cancel anytime
+              </p>
+
+              <ul
+                class="mt-6 flex-1 space-y-2.5 text-xs text-slate-600 sm:text-sm"
+              >
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >Unlimited invoices
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >7.5% VAT &amp; custom logo
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >WhatsApp reminders
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >Repeat client directory
+                </li>
+              </ul>
+
+              <a
+                href="#builder"
+                class="mt-7 inline-flex w-full items-center justify-center rounded-lg bg-blue-600 px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:bg-blue-700"
+              >
+                Get Pro
+              </a>
+            </div>
+
+            <div
+              class="flex flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm"
+            >
+              <p class="text-sm font-semibold text-slate-900">
+                Business
+              </p>
+              <p class="mt-3 flex items-baseline gap-1.5">
+                <span
+                  id="biz-price"
+                  class="text-3xl font-bold tracking-tight tabular-nums text-slate-900"
+                  >₦12,000</span
+                >
+                <span class="text-xs text-slate-500">/month</span>
+              </p>
+              <p id="biz-sub" class="mt-1 text-[11px] text-slate-400">
+                Billed monthly · cancel anytime
+              </p>
+
+              <ul
+                class="mt-6 flex-1 space-y-2.5 text-xs text-slate-600 sm:text-sm"
+              >
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >Multi-user team access
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >Recurring invoices
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >Exportable Naira reports
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="size-3.5 shrink-0 text-blue-600"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4.5 12.75l6 6 9-13.5" /></svg
+                  >Priority support
+                </li>
+              </ul>
+
+              <a
+                href="#builder"
+                class="mt-7 inline-flex w-full items-center justify-center rounded-lg border border-slate-200 px-4 py-2.5 text-xs font-semibold text-slate-800 transition hover:bg-slate-50"
+              >
+                Choose Business
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="bg-white py-16 lg:py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-blue-600"
+            >
+              Testimonials
+            </p>
+            <h2
+              class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+            >
+              Used by people who bill clients every week
+            </h2>
+          </div>
+
+          <div class="mt-8 grid gap-5 md:grid-cols-3">
+            <article
+              class="flex flex-col rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6"
+            >
+              <blockquote
+                class="flex-1 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                “Before BillNote, I used to type account numbers into
+                WhatsApp and hope clients didn't misread a digit. Now
+                I send one clean link and payment lands the same
+                afternoon.”
+              </blockquote>
+              <footer
+                class="mt-6 flex items-center gap-3 border-t border-slate-200/70 pt-4"
+              >
+                <span
+                  class="grid size-8 place-items-center rounded-full bg-slate-100 text-[10px] font-semibold text-slate-700"
+                  >TB</span
+                >
+                <div>
+                  <p class="text-xs font-semibold text-slate-900">
+                    Tobi Balogun
+                  </p>
+                  <p class="text-[11px] text-slate-500">
+                    Brand Designer, Yaba
+                  </p>
+                </div>
+              </footer>
+            </article>
+
+            <article
+              class="flex flex-col rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6"
+            >
+              <blockquote
+                class="flex-1 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                “Corporate catering clients always ask for a proper
+                VAT breakdown. Toggling 7.5% VAT in one click saves me
+                from redrawing quotes in Excel.”
+              </blockquote>
+              <footer
+                class="mt-6 flex items-center gap-3 border-t border-slate-200/70 pt-4"
+              >
+                <span
+                  class="grid size-8 place-items-center rounded-full bg-slate-100 text-[10px] font-semibold text-slate-700"
+                  >AE</span
+                >
+                <div>
+                  <p class="text-xs font-semibold text-slate-900">
+                    Amaka Eze
+                  </p>
+                  <p class="text-[11px] text-slate-500">
+                    Catering Director, Lekki
+                  </p>
+                </div>
+              </footer>
+            </article>
+
+            <article
+              class="flex flex-col rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6"
+            >
+              <blockquote
+                class="flex-1 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                “I bill retainers in Naira every month and need a
+                paper trail that doesn't look cobbled together.
+                BillNote feels like Stripe but specifically for Lagos
+                and Abuja.”
+              </blockquote>
+              <footer
+                class="mt-6 flex items-center gap-3 border-t border-slate-200/70 pt-4"
+              >
+                <span
+                  class="grid size-8 place-items-center rounded-full bg-slate-100 text-[10px] font-semibold text-slate-700"
+                  >DA</span
+                >
+                <div>
+                  <p class="text-xs font-semibold text-slate-900">
+                    Dapo Ajayi
+                  </p>
+                  <p class="text-[11px] text-slate-500">
+                    Content Contractor, Abuja
+                  </p>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section id="faq" class="bg-[#F8FAFC] py-16 lg:py-24">
+        <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-blue-600"
+            >
+              FAQ
+            </p>
+            <h2
+              class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+            >
+              Questions, answered
+            </h2>
+
+            <div
+              class="mt-5 flex flex-wrap justify-center gap-2"
+              role="tablist"
+              aria-label="FAQ categories"
+            >
+              <button
+                type="button"
+                class="faq-filter-btn is-active rounded-full bg-[#0F172A] px-3.5 py-1.5 text-[11px] font-medium text-white transition"
+                data-category="all"
+                aria-pressed="true"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="faq-filter-btn rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[11px] font-medium text-slate-600 transition hover:border-slate-300"
+                data-category="payments"
+                aria-pressed="false"
+              >
+                Payments &amp; Banks
+              </button>
+              <button
+                type="button"
+                class="faq-filter-btn rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[11px] font-medium text-slate-600 transition hover:border-slate-300"
+                data-category="vat"
+                aria-pressed="false"
+              >
+                VAT &amp; Billing
+              </button>
+              <button
+                type="button"
+                class="faq-filter-btn rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[11px] font-medium text-slate-600 transition hover:border-slate-300"
+                data-category="whatsapp"
+                aria-pressed="false"
+              >
+                WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-8 space-y-3">
+            <div
+              class="faq-item is-open rounded-xl border border-slate-200 bg-white"
+              data-category="payments"
+            >
+              <button
+                type="button"
+                class="faq-toggle flex w-full items-center justify-between px-5 py-4 gap-4 text-left cursor-pointer"
+                aria-expanded="true"
+              >
+                <span
+                  class="text-xs font-semibold text-slate-900 sm:text-sm"
+                  >Which Nigerian banks work with BillNote?</span
+                >
+                <svg
+                  class="faq-chevron size-4 shrink-0 text-slate-400 transition-transform"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div
+                class="faq-answer px-5 pb-4 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Every CBN-licensed commercial and microfinance bank
+                works seamlessly—including GTBank, Access Bank,
+                Zenith, UBA, First Bank, Kuda, Moniepoint, and OPay.
+                Clients transfer straight to your account with zero
+                extra fees.
+              </div>
+            </div>
+
+            <div
+              class="faq-item rounded-xl border border-slate-200 bg-white"
+              data-category="vat"
+            >
+              <button
+                type="button"
+                class="faq-toggle flex w-full items-center justify-between px-5 py-4 gap-4 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span
+                  class="text-xs font-semibold text-slate-900 sm:text-sm"
+                  >How does the 7.5% VAT toggle work?</span
+                >
+                <svg
+                  class="faq-chevron size-4 shrink-0 text-slate-400 transition-transform"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div
+                class="faq-answer px-5 pb-4 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Switch it on inside the invoice builder and BillNote
+                adds the FIRS standard 7.5% VAT line automatically,
+                recalculating subtotal, VAT, and total due in real
+                time.
+              </div>
+            </div>
+
+            <div
+              class="faq-item rounded-xl border border-slate-200 bg-white"
+              data-category="payments"
+            >
+              <button
+                type="button"
+                class="faq-toggle flex w-full items-center justify-between px-5 py-4 gap-4 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span
+                  class="text-xs font-semibold text-slate-900 sm:text-sm"
+                  >Do my clients need a BillNote account to view or
+                  pay?</span
+                >
+                <svg
+                  class="faq-chevron size-4 shrink-0 text-slate-400 transition-transform"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div
+                class="faq-answer px-5 pb-4 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                No account needed. Your client opens the invoice link
+                on any phone or browser, sees the breakdown and bank
+                details, and transfers directly to your bank.
+              </div>
+            </div>
+
+            <div
+              class="faq-item rounded-xl border border-slate-200 bg-white"
+              data-category="vat"
+            >
+              <button
+                type="button"
+                class="faq-toggle flex w-full items-center justify-between px-5 py-4 gap-4 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span
+                  class="text-xs font-semibold text-slate-900 sm:text-sm"
+                  >Can I pay for Pro or Business in Naira?</span
+                >
+                <svg
+                  class="faq-chevron size-4 shrink-0 text-slate-400 transition-transform"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div
+                class="faq-answer px-5 pb-4 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                Yes. All plans are billed in Nigerian Naira via local
+                card or bank transfer—no dollar conversions or FX
+                surprises.
+              </div>
+            </div>
+
+            <div
+              class="faq-item rounded-xl border border-slate-200 bg-white"
+              data-category="whatsapp"
+            >
+              <button
+                type="button"
+                class="faq-toggle flex w-full items-center justify-between px-5 py-4 gap-4 text-left cursor-pointer"
+                aria-expanded="false"
+              >
+                <span
+                  class="text-xs font-semibold text-slate-900 sm:text-sm"
+                  >What happens if I exceed 5 invoices on the free
+                  Starter plan?</span
+                >
+                <svg
+                  class="faq-chevron size-4 shrink-0 text-slate-400 transition-transform"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div
+                class="faq-answer px-5 pb-4 text-xs leading-relaxed text-slate-600 sm:text-sm"
+              >
+                You can keep drafting and sending WhatsApp reminders
+                anytime, and upgrade to Pro in one tap when you need
+                unlimited invoices.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ BOTTOM CTA ============ -->
+      <section
+        class="bg-[#0F172A] py-16 text-center text-white sm:py-20"
+      >
+        <div class="mx-auto max-w-2xl px-4 sm:px-6">
+          <h2
+            class="text-2xl font-bold leading-tight tracking-tight sm:text-4xl"
+          >
+            Stop chasing screenshots.<br />Start sending real
+            invoices.
+          </h2>
+          <p
+            class="mt-4 text-xs leading-relaxed text-slate-400 sm:text-sm"
+          >
+            Join 2,400+ Nigerian freelancers and small businesses
+            getting paid on time.
+          </p>
+          <button
+            type="button"
+            data-auth-open="signup"
+            class="cursor-pointer mt-7 inline-flex items-center justify-center rounded-full bg-blue-600 px-12 py-3 text-xs font-semibold text-white shadow-lg shadow-blue-600/25 transition hover:bg-blue-500 active:scale-[0.98] sm:text-sm"
+          >
+            Start free
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-[#0B1120] text-slate-400">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col justify-between gap-5 border-b border-white/10 py-10 md:flex-row md:items-center"
+        >
+          <div>
+            <h3 class="text-sm font-semibold text-white">
+              Get invoicing tips &amp; product updates
+            </h3>
+            <p class="mt-1 text-xs text-slate-400">
+              Practical guides on Naira cashflow and 7.5% VAT—no spam.
+            </p>
+          </div>
+
+          <form
+            id="newsletter-form"
+            class="flex w-full max-w-sm items-center gap-2"
+          >
+            <input
+              type="email"
+              required
+              placeholder="you@studio.ng"
+              aria-label="Email address"
+              class="w-full rounded-full border border-white/10 bg-white/5 px-4 py-2.5 text-xs text-white placeholder:text-slate-500 outline-none focus:border-blue-500"
+            />
+            <button
+              type="submit"
+              class="shrink-0 rounded-full bg-blue-600 px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-blue-500"
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+
+        <div class="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-12">
+          <div class="lg:col-span-4">
+            <a
+              href="#top"
+              class="flex items-center gap-2.5 text-white"
+            >
+              <span
+                class="grid size-8 place-items-center rounded-lg bg-blue-600 text-xs font-semibold text-white"
+                >B</span
+              >
+              <span class="text-base font-semibold tracking-tight"
+                >BillNote</span
+              >
+            </a>
+
+            <p
+              class="mt-4 max-w-xs text-xs leading-relaxed text-slate-400"
+            >
+              Clean Naira invoicing, 7.5% VAT math, and WhatsApp
+              payment tracking for Nigerian businesses.
+            </p>
+
+            <div class="mt-5 flex items-center gap-2">
+              <a
+                href="https://x.com/Israelbuildz"
+                rel="noopener noreferrer"
+                aria-label="X"
+                class="grid size-8 place-items-center rounded-lg border border-white/10 bg-white/5 text-slate-300 transition hover:bg-white/10 hover:text-white"
+              >
+                <svg
+                  class="size-3.5"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="mailto:08024763000biyi@gmail.com"
+                aria-label="Email"
+                class="grid size-8 place-items-center rounded-lg border border-white/10 bg-white/5 text-slate-300 transition hover:bg-white/10 hover:text-white"
+              >
+                <svg
+                  class="size-3.5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <div
+              class="mt-5 inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[10px] font-medium text-slate-300"
+            >
+              <span
+                class="size-1.5 rounded-full bg-emerald-400"
+              ></span>
+              All systems operational
+            </div>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h4 class="text-xs font-semibold text-white">Product</h4>
+            <ul class="mt-3.5 space-y-2.5 text-xs">
+              <li>
+                <a
+                  href="#features"
+                  class="transition hover:text-white"
+                  >Features</a
+                >
+              </li>
+              <li>
+                <a href="#builder" class="transition hover:text-white"
+                  >Create Invoice</a
+                >
+              </li>
+              <li>
+                <a href="#pricing" class="transition hover:text-white"
+                  >Pricing</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h4 class="text-xs font-semibold text-white">
+              Resources
+            </h4>
+            <ul class="mt-3.5 space-y-2.5 text-xs">
+              <li>
+                <a href="#" class="transition hover:text-white"
+                  >Help Center</a
+                >
+              </li>
+              <li>
+                <a href="#faq" class="transition hover:text-white"
+                  >FAQ</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h4 class="text-xs font-semibold text-white">Company</h4>
+            <ul class="mt-3.5 space-y-2.5 text-xs">
+              <li>
+                <a
+                  href="mailto:hello@billnote.ng"
+                  class="transition hover:text-white"
+                  >hello@billnote.ng</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h4 class="text-xs font-semibold text-white">Legal</h4>
+            <ul class="mt-3.5 space-y-2.5 text-xs">
+              <li>
+                <a href="#" class="transition hover:text-white"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a href="#" class="transition hover:text-white"
+                  >Terms of Service</a
+                >
+              </li>
+              <li>
+                <a href="#" class="transition hover:text-white"
+                  >Security</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col justify-between gap-3 border-t border-white/10 py-6 text-[11px] text-slate-500 sm:flex-row"
+        >
+          <p>
+            © 2026 BillNote Technologies. Built in Lagos, Nigeria.
+          </p>
+          <p>Prices in Nigerian Naira (₦)</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============ AUTH MODAL ============ -->
+    <div
+      id="auth-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="auth-modal-title"
+    >
+      <div
+        class="relative w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl sm:p-7"
+      >
+        <!-- Close button -->
+        <button
+          id="auth-close-btn"
+          type="button"
+          aria-label="Close modal"
+          class="absolute right-4 top-4 grid size-8 cursor-pointer place-items-center rounded-lg text-slate-400 transition hover:bg-slate-100 hover:text-slate-700"
+        >
+          <svg
+            class="size-4"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+
+        <!-- Brand mark -->
+        <div class="flex items-center gap-2">
+          <span
+            class="grid size-7 place-items-center rounded-lg bg-blue-600 text-xs font-bold text-white"
+            >B</span
+          >
+          <span class="text-sm font-semibold text-slate-900"
+            >BillNote</span
+          >
+        </div>
+
+        <h2
+          id="auth-modal-title"
+          class="mt-4 text-xl font-bold tracking-tight text-slate-900"
+        >
+          Welcome back
+        </h2>
+        <p
+          id="auth-modal-sub"
+          class="mt-1 text-xs text-slate-500 sm:text-sm"
+        >
+          Sign in to access your saved invoices and clients.
+        </p>
+
+        <!-- Tabs -->
+        <div
+          class="mt-5 grid grid-cols-2 rounded-lg bg-slate-100 p-1 text-xs font-semibold"
+        >
+          <button
+            id="tab-signin"
+            type="button"
+            class="cursor-pointer rounded-md bg-white py-2 text-slate-900 shadow-xs transition"
+          >
+            Sign in
+          </button>
+          <button
+            id="tab-signup"
+            type="button"
+            class="cursor-pointer rounded-md py-2 text-slate-500 transition hover:text-slate-900"
+          >
+            Create account
+          </button>
+        </div>
+
+        <!-- Form -->
+        <form id="auth-form" class="mt-5 space-y-4">
+          <div id="auth-name-group" class="hidden">
+            <label
+              for="auth-name"
+              class="block text-xs font-medium text-slate-700"
+              >Business or full name</label
+            >
+            <input
+              id="auth-name"
+              type="text"
+              placeholder="e.g. Adesola Designs"
+              class="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15"
+            />
+          </div>
+
+          <div>
+            <label
+              for="auth-email"
+              class="block text-xs font-medium text-slate-700"
+              >Email address</label
+            >
+            <input
+              id="auth-email"
+              type="email"
+              required
+              placeholder="you@business.com"
+              class="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15"
+            />
+          </div>
+
+          <div>
+            <label
+              for="auth-password"
+              class="block text-xs font-medium text-slate-700"
+              >Password</label
+            >
+            <input
+              id="auth-password"
+              type="password"
+              required
+              minlength="6"
+              placeholder="••••••••"
+              class="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15"
+            />
+          </div>
+
+          <button
+            id="auth-submit-btn"
+            type="submit"
+            class="w-full cursor-pointer rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 active:scale-[0.99]"
+          >
+            Sign in
+          </button>
+
+          <p
+            id="auth-feedback"
+            class="hidden rounded-lg bg-emerald-50 px-3 py-2 text-center text-xs font-medium text-emerald-700"
+          ></p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

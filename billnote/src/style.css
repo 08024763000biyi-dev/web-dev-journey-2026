@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+html {
+  font-family:
+    "Plus Jakarta Sans",
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    sans-serif;
+  scroll-padding-top: 6rem;
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+/* ---- Navbar states ---- */
+#site-header {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 100%;
+  border-radius: 0px;
+  background-color: rgba(248, 250, 252, 0);
+  border: 1px solid transparent;
+  color: #0f172a;
+  box-shadow: none;
+  transition:
+    top 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    max-width 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-radius 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 280ms ease,
+    border-color 280ms ease,
+    box-shadow 280ms ease,
+    color 200ms ease;
+}
+
+/* Inner container aligns with hero at top, tightens inside pill on scroll */
+#site-header .header-inner {
+  max-width: 72rem; /* matches max-w-6xl */
+  margin: 0 auto;
+  height: 4.5rem;
+  transition: height 280ms ease;
+}
+
+/* Top-state nav link hover */
+#site-header .nav-link {
+  color: #475569;
+  border-radius: 9999px;
+  padding: 0.45rem 0.9rem;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    backdrop-filter 200ms ease,
+    border-color 200ms ease;
+  border: 1px solid transparent;
+}
+
+#site-header .nav-link:hover {
+  color: #0f172a;
+  background-color: rgba(15, 23, 42, 0.06);
+}
+
+#site-header .login-link {
+  color: #334155;
+}
+#site-header .login-link:hover {
+  color: #0f172a;
+  background-color: rgba(15, 23, 42, 0.06);
+}
+
+#site-header #menu-btn {
+  border-color: rgba(15, 23, 42, 0.14);
+  color: #0f172a;
+}
+
+#site-header #mobile-menu {
+  background-color: rgba(255, 255, 255, 0.94);
+  border-color: rgba(15, 23, 42, 0.158);
+  color: #0f172a;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Before scrolling  */
+#site-header #mobile-menu a:hover {
+  background-color: rgba(15, 23, 42, 0.06);
+  color: #0f172a;
+}
+
+/* ---- Scrolled floating glass pill state ---- */
+#site-header.glass-header {
+  top: 0.9rem;
+  width: calc(100% - 1.5rem);
+  max-width: 64rem;
+  border-radius: 9999px;
+  background-color: rgba(15, 23, 42, 0.76);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #f8fafc;
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.24);
+}
+
+/* After scrolling (dark glass background → subtle light hover) */
+#site-header.glass-header #mobile-menu a:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+#site-header.glass-header .header-inner {
+  height: 3.5rem;
+}
+
+/* Glassy hover on nav links when scrolled */
+#site-header.glass-header .nav-link {
+  color: rgba(226, 232, 240, 0.88);
+}
+
+#site-header.glass-header .nav-link:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.22);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+#site-header.glass-header .nav-link.is-active {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+#site-header.glass-header .login-link {
+  color: rgba(241, 245, 249, 0.9);
+}
+#site-header.glass-header .login-link:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+#site-header.glass-header #menu-btn {
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #f8fafc;
+}
+
+#site-header.glass-header #mobile-menu {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #f8fafc;
+  border-radius: 0 0 1.25rem 1.25rem;
+}
+
+/* Keep mobile pill corners friendly when dropdown is open */
+#site-header.menu-open {
+  border-radius: 1.5rem !important;
+}
+
+/* FAQ accordion */
+.faq-answer {
+  display: none;
+}
+.faq-item.is-open .faq-answer {
+  display: block;
+}
+.faq-item.is-open .faq-chevron {
+  transform: rotate(180deg);
+}
+.faq-item.is-hidden {
+  display: none;
+}
+
+/* Question header (clickable area) */
+.faq-toggle {
+  background-color: #f8fafc; /* subtle light slate tint */
+  transition: background-color 180ms ease;
+}
+
+.faq-toggle:hover {
+  background-color: #f1f5f9; /* slightly darker on hover */
+}
+
+/* Give a clean divider when the answer is open */
+.faq-item.is-open .faq-toggle {
+  background-color: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Extra breathing room above the white answer area */
+.faq-item.is-open .faq-answer {
+  padding-top: 0.875rem;
+}
+
+/* Hide number input spinners */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+
+/* Print only the invoice preview card when saving as PDF */
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  /* Stop hidden sections from creating extra blank pages */
+  html,
+  body {
+    height: 100vh !important;
+    overflow: hidden !important;
+    background: #ffffff !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  #invoice-preview-card,
+  #invoice-preview-card * {
+    visibility: visible;
+  }
+
+  #invoice-preview-card {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 640px;
+    border: 1px solid #e2e8f0;
+    box-shadow: none;
+  }
+
+  .invoice-actions {
+    display: none !important;
+  }
+}
